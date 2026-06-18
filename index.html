@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuiskalteng.com</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menuScreen" class="screen active">
+
+    <h1>KUIS KALIMANTAN TENGAH</h1>
+
+    <button id="playBtn">
+        ▶ PLAY
+    </button>
+
+</div>
+
+<div id="quizScreen" class="screen">
+
+    <div class="topbar">
+        <div id="questionNumber"></div>
+        <div id="timer"></div>
+    </div>
+
+    <div class="card">
+
+        <h2 id="question"></h2>
+
+        <div id="answers"></div>
+
+    </div>
+
+</div>
+
+<div id="resultScreen" class="screen">
+
+    <h1>Quiz Selesai</h1>
+
+    <h2 id="finalScore"></h2>
+
+    <button onclick="restartGame()">
+        Main Lagi
+    </button>
+
+    <button onclick="backToMenu()">
+        Menu Utama
+    </button>
+
+</div>
+
+<!-- MUSIK -->
+<audio id="bgMusic" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<script src="main.js"></script>
+
+</body>
+</html>
